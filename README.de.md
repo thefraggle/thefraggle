@@ -4,7 +4,7 @@
 
 ### Papi 1.0 | Generation X | T-Shirt & Tattoos | Kaffeetrinker
 
-Zwischen Home-Office, Rock-Konzerten und Gaming-Sessions schlägt mein Herz fürs Tüfteln und für datenschutzfreundliche Tools. Unter **[goork.de](https://goork.de)** entwickle ich mobile Apps — aktuell mit Fokus auf **SongFlip**, **FamWake** und **MapFlip** — und bündele alle meine Links auf meinem Social-Hub unter **[notthoff.org](https://notthoff.org)**.
+Zwischen Home-Office, Rock-Konzerten und Gaming-Sessions schlägt mein Herz fürs Tüfteln und für datenschutzfreundliche Tools. Unter **[goork.de](https://goork.de)** entwickle ich mobile & Web-Apps — aktuell mit Fokus auf **SongFlip**, **Plinglist**, **FamWake** und **MapFlip** — und bündele alle meine Links auf meinem Social-Hub unter **[notthoff.org](https://notthoff.org)**.
 
 <a href="https://notthoff.org"><img src="https://img.shields.io/badge/notthoff.org-Social_Hub-222222.svg?style=for-the-badge&logo=safari&logoColor=white" alt="notthoff.org" height="28" /></a> <a href="https://goork.de"><img src="https://img.shields.io/badge/goork.de-App_Studio-0F172A.svg?style=for-the-badge&logo=googleplay&logoColor=white" alt="goork.de" height="28" /></a> <a href="https://github.com/sponsors/thefraggle"><img src="https://img.shields.io/badge/Sponsor-%40thefraggle-EA4AAA.svg?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Auf GitHub sponsorn" height="28" /></a>
 
@@ -15,13 +15,17 @@ Zwischen Home-Office, Rock-Konzerten und Gaming-Sessions schlägt mein Herz für
 #### ⭐ [SongFlip](https://github.com/thefraggle/songflip)
 > *„Musik mit Freunden zu teilen, sollte völlig mühelos sein. SongFlip beseitigt die Barrieren zwischen den Plattformen, damit jeder Songs direkt im eigenen Lieblings-Player genießen kann – ganz ohne Extraklicks.“*
 
-Automatischer Zero-Click Musik- & Podcast-Link-Konverter für Android & iOS über **14+ Dienste** (Spotify, Apple Music & Podcasts, YouTube Music, Tidal, Qobuz, Deezer, Amazon Music, SoundCloud, Bandcamp, Beatport, Audiomack, Idagio, Anghami, Pocket Casts).
+Automatischer Zero-Click Musik- & Podcast-Link-Konverter für Android, iOS & Desktop-Browser über **14+ Dienste** (Spotify, Apple Music & Podcasts, YouTube Music, Tidal, Qobuz, Deezer, Amazon Music, SoundCloud, Bandcamp, Beatport, Audiomack, Idagio, Anghami, Pocket Casts).
 - **Highlights:** 0-Click Hintergrund-Weiterleitung, *Listen & Flip* Musikerkennung (inkl. Offline Club Mode), Universal Playlist Converter & Web-Sharing (`songflip.link/p/...`), Audiophile Quality Matcher.
 - **Presse:** 📰 **[Featured on Android Authority](https://www.androidauthority.com/songflip-music-link-redirect-android-3711432/)**
-- *Lizenz:* GPL-3.0 | *Stack:* Kotlin Multiplatform (KMP), Jetpack Compose, Swift, SwiftUI, Ktor, Firebase Cloud Functions, RevenueCat, Aptabase  
-👉 **[Google Play](https://play.google.com/store/apps/details?id=de.goork.songflip)** | **[iOS Beta (TestFlight)](https://testflight.apple.com/join/c2ceF8ZK)** | **[songflip.link](https://songflip.link)** | **[Quellcode](https://github.com/thefraggle/songflip)**
+- *Lizenz:* GPL-3.0 | *Stack:* Kotlin Multiplatform (KMP), Jetpack Compose, Swift, SwiftUI, WebExtensions (MV3), Ktor, Firebase Cloud Functions, RevenueCat, Aptabase  
+👉 **[Google Play](https://play.google.com/store/apps/details?id=de.goork.songflip)** | **[iOS Beta (TestFlight)](https://testflight.apple.com/join/c2ceF8ZK)** | **[Browser-Add-on](https://songflip.link/extension-de.html)** | **[songflip.link](https://songflip.link)** | **[Quellcode](https://github.com/thefraggle/songflip)**
 
 ---
+
+**[Plinglist](https://github.com/thefraggle/plinglist)** – Schneller, lokaler To-Do-Listen-Nachfolger für **Wunderlist** & **Microsoft To Do** in 22 Sprachen. Koppelt Geräte und geteilte Listen sofort per Sync-Key ohne Account-Zwang – mit Echtzeit-Sync, 1-Klick-Import und optionalem Self-Hosting.  
+*Lizenz:* AGPL-3.0 | *Stack:* TypeScript, Local-First PWA (HLC Sync), Node.js, SQLite (WAL), Capacitor 7 (iOS, iPadOS, macOS, Android), Docker  
+👉 **[App Store](https://apps.apple.com/de/app/plinglist-to-do-checklist/id6839056838)** | **[Web-App](https://plinglist.app)** | **[plinglist.de](https://plinglist.de)** | **[Quellcode](https://github.com/thefraggle/plinglist)**
 
 **[FamWake](https://github.com/thefraggle/familienwecker)** *(Familienwecker)* – Eine smarte Wecker- & Bad-Planer-App, die den morgendlichen Stress einer Familie durch Struktur und Ruhe ersetzt. 🏆 *#3 Daily Winner bei Uneed*  
 *Lizenz:* GPL-3.0 | *Stack:* Kotlin Multiplatform (KMP), Jetpack Compose, Swift, SwiftUI, iOS AlarmKit, Firebase Auth/Firestore/Cloud Functions, Aptabase, RevenueCat  
@@ -39,16 +43,16 @@ Automatischer Zero-Click Musik- & Podcast-Link-Konverter für Android & iOS übe
 
 ### 💖 Open Source unterstützen
 
-Alle meine Apps sind Open Source, werbefrei und konsequent datensparsam ohne Tracking. Wenn dir **SongFlip**, **FamWake** oder **MapFlip** Zeit und Nerven sparen, freue ich mich über Support für die Weiterentwicklung:
+Alle meine Apps sind Open Source, werbefrei und konsequent datensparsam ohne Tracking. Wenn dir **SongFlip**, **Plinglist**, **FamWake** oder **MapFlip** Zeit und Nerven sparen, freue ich mich über Support für die Weiterentwicklung:
 
 <a href="https://github.com/sponsors/thefraggle"><img src="https://img.shields.io/badge/Sponsor_%40thefraggle_auf_GitHub-EA4AAA.svg?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor @thefraggle auf GitHub" height="28" /></a>
 
 ---
 
 #### 🌐 Webprojekte
-**[notthoff.org](https://notthoff.org)** – Meine digitale Visitenkarte und mein Social-Hub im Linktree-Stil mit Dark-Glassmorphism-Design. (*Vanilla HTML/CSS/JS*)  
+**[notthoff.org](https://notthoff.org)** – Meine zweisprachige digitale Visitenkarte und mein Social-Hub im Bento-Grid-Design mit Light-/Dark-Mode und PWA-Support. (*Vanilla HTML/CSS/JS, PWA*)  
 **[goork.it](https://goork.it)** – Schlanker URL-Shortener mit Wunsch-Aliasen, Auto-Expiry, Admin-Dashboard und n8n-API-Schnittstelle. (*React, Tailwind CSS v4, Express, Prisma/SQLite*)  
-**[schlawinerdogs.de](https://schlawinerdogs.de)** – Responsive Landingpage für eine Beißkorb-Beratung. (*Vanilla HTML/CSS/JS*)
+**[schlawinerdogs.de](https://schlawinerdogs.de)** – Barrierefreie Website und Ratgeber rund um eine Berliner Maulkorbberatung. (*Vanilla HTML/CSS/JS*)
 
 #### ⚙️ Self-Hosted, Automation & Infrastruktur
 - **Forgejo Git-Infrastruktur** – Selbstgehostete Forgejo-Instanz als primäre Entwicklungsplattform mit automatisiertem Push-Mirroring nach GitHub. *(Forgejo, Git, Docker, Bash)*
@@ -73,7 +77,7 @@ Alle meine Apps sind Open Source, werbefrei und konsequent datensparsam ohne Tra
 ---
 
 ### 💬 Lass uns vernetzen!
-<a href="https://notthoff.org"><img src="https://img.shields.io/badge/notthoff.org-Mein_Hub-222222.svg?style=for-the-badge&logo=safari&logoColor=white" alt="Website" height="28" /></a> <a href="https://www.linkedin.com/in/daniel-notthoff"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a> <a href="https://bsky.app/profile/thefraggle.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF.svg?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" height="28" /></a> <a href="https://instagram.com/dnotthoff"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" height="28" /></a> <a href="https://github.com/sponsors/thefraggle"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA.svg?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" height="28" /></a>
+<a href="https://notthoff.org"><img src="https://img.shields.io/badge/notthoff.org-Social_Hub-222222.svg?style=for-the-badge&logo=safari&logoColor=white" alt="Website" height="28" /></a> <a href="https://www.linkedin.com/in/daniel-notthoff"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a> <a href="https://bsky.app/profile/thefraggle.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF.svg?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" height="28" /></a> <a href="https://instagram.com/dnotthoff"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" height="28" /></a> <a href="https://github.com/sponsors/thefraggle"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA.svg?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" height="28" /></a>
 
 ---
 
